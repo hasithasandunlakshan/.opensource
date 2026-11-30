@@ -19,7 +19,7 @@ Full Stack Developer @ Upwork | Engineering Undergraduate at University of Morat
 <table align="center">
   <tr>
     <td align="center" width="200" style="padding: 20px;">
-      <h2 style="margin: 0; font-size: 2.5em;">29</h2>
+      <h2 style="margin: 0; font-size: 2.5em;">31</h2>
       <p style="margin: 5px 0 0 0; font-weight: 600;">Contributions</p>
     </td>
     <td align="center" width="200" style="padding: 20px;">
@@ -44,7 +44,7 @@ Full Stack Developer @ Upwork | Engineering Undergraduate at University of Morat
 
 The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 
-**3 contributions** • TypeScript • **★ 115,231**
+**3 contributions** • TypeScript • **★ 115,638**
 
 ---
 
@@ -259,7 +259,7 @@ Behavior is intended to remain unchanged.
 
 Connect Supabase to your AI assistants
 
-**1 contribution** • TypeScript • **★ 3,018**
+**1 contribution** • TypeScript • **★ 3,031**
 
 ---
 
@@ -304,7 +304,7 @@ These issues were identified while implementing new database tools. Resolving th
 
 AsyncAPI specification website
 
-**24 contributions** • TypeScript • **★ 719**
+**24 contributions** • TypeScript • **★ 721**
 
 ---
 
@@ -1490,7 +1490,83 @@ Fixes #5469
 
 Website for the AsyncAPI Conference
 
-**1 contribution** • TypeScript • **★ 48**
+**3 contributions** • TypeScript • **★ 48**
+
+---
+
+#### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-merge-16.svg" width="16" height="16" align="absmiddle" alt="Merged" title="Merged pull request"> [improve ticket card theme styling](https://github.com/asyncapi/conference-website/pull/1010) <sub>[#1010](https://github.com/asyncapi/conference-website/pull/1010)</sub>
+
+<sub><strong>Merged</strong> on Oct 13, 2026</sub>
+
+- **Changes:** <code>+37</code> <code>-25</code> across 1 file
+- **Language:** TypeScript
+- **Approved by:** <img src="https://avatars.githubusercontent.com/u/44585452?u=fa0f6a137d8f8613707cc500dbbc19066be78bd8&v=4" width="24" height="24" align="absmiddle" alt="princerajpoot20" title="princerajpoot20">
+
+
+<details>
+<summary>View PR description</summary>
+
+**Description**
+
+- Updated the ticket card design to better match the website’s dark theme.
+- Improved text readability by using a stronger dark background and higher-contrast text colors.
+- Updated ticket status badges, benefit icons, carousel arrows, and indicators to use theme-friendly accent colors.
+- Kept the existing ticket carousel behavior unchanged.
+
+**Related issue(s)**
+
+Resolves #1009 
+
+- Before 
+<img width="1378" height="572" alt="Screenshot 2026-05-29 at 23 42 34" src="https://github.com/user-attachments/assets/6822f5b4-bf26-4d83-b3ed-c6cb9b6942b4" />
+
+- After 
+<img width="1312" height="619" alt="Screenshot 2026-05-29 at 23 41 50" src="https://github.com/user-attachments/assets/32241d14-59cf-41f3-a9d6-28e54be10e79" />
+
+</details>
+
+
+---
+
+#### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-merge-16.svg" width="16" height="16" align="absmiddle" alt="Merged" title="Merged pull request"> [add animated transition between venue list and details view in VenueSelector](https://github.com/asyncapi/conference-website/pull/1039) <sub>[#1039](https://github.com/asyncapi/conference-website/pull/1039)</sub>
+
+<sub><strong>Merged</strong> on Jul 12, 2026</sub>
+
+- **Changes:** <code>+44</code> <code>-36</code> across 1 file
+- **Language:** TypeScript
+- **Approved by:** <img src="https://avatars.githubusercontent.com/u/44585452?u=fa0f6a137d8f8613707cc500dbbc19066be78bd8&v=4" width="24" height="24" align="absmiddle" alt="princerajpoot20" title="princerajpoot20"> <img src="https://avatars.githubusercontent.com/u/122612557?u=7e8bcfb06d1868f2ed930640e8a6e69f498b0c51&v=4" width="24" height="24" align="absmiddle" alt="TenzDelek" title="TenzDelek">
+
+
+<details>
+<summary>View PR description</summary>
+
+**Description**
+
+* Fixed an issue in `VenueSelector.tsx` where toggling a meetup country caused a jarring layout shift.
+* The root cause was that the entering element (`venue-details`) was placed outside the `<AnimatePresence>` block, which caused it to render simultaneously with the exiting element (`venue-list`). Additionally, height differences between the country list and empty state views caused the content below it to jump.
+* Restructured the component by wrapping both conditionally rendered views inside a single `<AnimatePresence mode="wait">`.
+* Added a `min-h-[220px]` class to the animated containers to reserve stable layout space, preventing the content below from shifting when navigating between the list and empty states.
+
+**Testing**
+
+### Before Fix
+
+As shown below, clicking a country causes a visible layout shift because both views are mounted simultaneously and the container height collapses during the transition.
+
+<video src="https://github.com/user-attachments/assets/d704ec33-46a1-4022-b7a3-4467d33837fc" controls autoplay muted loop></video>
+
+### After Fix
+
+With `mode="wait"` and a stable `min-h-[220px]`, the transition handles entering and exiting components smoothly without disrupting the surrounding layout.
+
+<video src="https://github.com/user-attachments/assets/815c2176-9670-41d6-8504-d72d13145cdc" controls autoplay muted loop></video>
+
+**Related issue(s)**
+
+Fixes #1031
+
+</details>
+
 
 ---
 
@@ -1534,7 +1610,7 @@ Fixes #1005
 
 <div align="center">
 
-<sub>Last updated: November 18, 2026</sub>
+<sub>Last updated: November 30, 2026</sub>
 
 <br/>
 
