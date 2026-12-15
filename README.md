@@ -19,11 +19,11 @@ Full Stack Developer @ Upwork | Engineering Undergraduate at University of Morat
 <table align="center">
   <tr>
     <td align="center" width="200" style="padding: 20px;">
-      <h2 style="margin: 0; font-size: 2.5em;">31</h2>
+      <h2 style="margin: 0; font-size: 2.5em;">32</h2>
       <p style="margin: 5px 0 0 0; font-weight: 600;">Contributions</p>
     </td>
     <td align="center" width="200" style="padding: 20px;">
-      <h2 style="margin: 0; font-size: 2.5em;">4</h2>
+      <h2 style="margin: 0; font-size: 2.5em;">5</h2>
       <p style="margin: 5px 0 0 0; font-weight: 600;">Projects</p>
     </td>
     <td align="center" width="200" style="padding: 20px;">
@@ -44,7 +44,7 @@ Full Stack Developer @ Upwork | Engineering Undergraduate at University of Morat
 
 The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 
-**3 contributions** • TypeScript • **★ 115,638**
+**3 contributions** • TypeScript • **★ 115,984**
 
 ---
 
@@ -259,7 +259,7 @@ Behavior is intended to remain unchanged.
 
 Connect Supabase to your AI assistants
 
-**1 contribution** • TypeScript • **★ 3,031**
+**1 contribution** • TypeScript • **★ 3,057**
 
 ---
 
@@ -304,7 +304,7 @@ These issues were identified while implementing new database tools. Resolving th
 
 AsyncAPI specification website
 
-**24 contributions** • TypeScript • **★ 721**
+**24 contributions** • TypeScript • **★ 723**
 
 ---
 
@@ -1486,6 +1486,66 @@ Fixes #5469
 ---
 
 
+### <img src="https://github.com/wso2.png" width="28" height="28" align="absmiddle" alt="wso2"> [wso2/oxygen-ui](https://github.com/wso2/oxygen-ui)
+
+The Design System powering WSO2 products.
+
+**1 contribution** • TypeScript • **★ 76**
+
+---
+
+#### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-merge-16.svg" width="16" height="16" align="absmiddle" alt="Merged" title="Merged pull request"> [prevent content clipping on the Getting Started page](https://github.com/wso2/oxygen-ui/pull/715) <sub>[#715](https://github.com/wso2/oxygen-ui/pull/715)</sub>
+
+<sub><strong>Merged</strong> on Dec 15, 2026</sub>
+
+- **Changes:** <code>+1</code> <code>-1</code> across 1 file
+- **Language:** TypeScript
+- **Approved by:** <img src="https://avatars.githubusercontent.com/u/7569427?u=8b34201d70b185ca3d3ba7fb543e05f79892ee94&v=4" width="24" height="24" align="absmiddle" alt="jeradrutnam" title="jeradrutnam">
+
+
+<details>
+<summary>View PR description</summary>
+
+### Purpose
+
+
+Fix clipped text and installation commands on the Getting Started documentation page at narrow viewport widths by changing its Storybook layout from centered to fullscreen.
+
+### Related Issues
+
+- #714 
+
+- Before  
+
+<img width="379" height="765" alt="Screenshot 2026-11-26 at 06 24 19" src="https://github.com/user-attachments/assets/cf16d735-0355-488e-9a16-5342d59a6635" />
+
+- Now 
+<img width="397" height="828" alt="Screenshot 2026-11-26 at 06 25 28" src="https://github.com/user-attachments/assets/c7a138c4-1699-46bc-afe9-865cd9a74b02" />
+
+### Related PRs
+
+- N/A
+
+### Checklist
+
+- [x] Followed the [CONTRIBUTING](https://github.com/wso2/oxygen-ui/blob/main/CONTRIBUTING.md) guidelines.
+- [x] Manual test round performed and verified.
+- [x] Documentation provided. (Add links if there are any)
+- [ ] Unit tests provided. (Add links if there are any)
+- [ ] Storybook stories updated/added (if applicable)
+
+### Security checks
+
+- [x] Followed secure coding standards in http://wso2.com/technical-reports/wso2-secure-engineering-guidelines?
+- [x] Confirmed that this PR doesn't commit any keys, passwords, tokens, usernames, or other secrets?
+
+</details>
+
+
+
+---
+
+
 ### <img src="https://github.com/asyncapi.png" width="28" height="28" align="absmiddle" alt="asyncapi"> [asyncapi/conference-website](https://github.com/asyncapi/conference-website)
 
 Website for the AsyncAPI Conference
@@ -1610,7 +1670,7 @@ Fixes #1005
 
 <div align="center">
 
-<sub>Last updated: November 30, 2026</sub>
+<sub>Last updated: December 15, 2026</sub>
 
 <br/>
 
